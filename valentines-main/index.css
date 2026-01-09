@@ -1,0 +1,77 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+.main{
+    background-image: url(ikennabackground.jpg);
+    background-size: contain;
+    background-position: center;
+    
+}
+.container {
+    text-align: center;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 400px;
+    position: relative;
+    min-height: 400px;
+    background-image: url(ikay_background.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+#bear-img {
+    width: 150px;
+    margin-bottom: 20px;
+}
+
+button{
+    padding: 12px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.botn{
+    background-color: #ff4d6d;
+    color: white;
+    position:  left;
+    transition: 0.4s ease-in-out;
+}
+.botn:hover{
+    background-color: greenyellow;
+
+}
+
+.btn{
+    background-color: #808080;
+    color: white;
+    position: absolute;
+    transition: 0.4s ease-in-out;
+}
+.btn:hover {
+    background: rgb(200, 31, 200);
+    border-style: none;
+    transform: scale(1.05);
+}
+.question{
+    font-family: 'Times new roman', Times, sans-serif;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+.flower {
+    width: 100px;
+    margin: 10px;
+    transition: transform 0.3s ease;
+}
+.flower:hover {
+    transform: scale(1.2);
+}
